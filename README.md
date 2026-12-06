@@ -80,3 +80,7 @@ http://127.0.0.1:5000
 - Add data validation
 - Add visualization dashboard
 
+## Notes
+
+- Using a virtual environment (`python -m venv .venv`) is recommended before installing dependencies.
+- This project is intended for educational and demonstration purposes rather than clinical diagnosis.
